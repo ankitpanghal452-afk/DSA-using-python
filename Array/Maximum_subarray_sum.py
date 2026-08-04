@@ -13,19 +13,3 @@ for i in range(n): # range start from 0 to n
     print(maxi)
 
 
-
-# KADANE SOLUTION
-
-# In this solution whenever the total is zero and then make sure it must make it zero 
-
-# nums=[-2,1,-3,4,-1,2,1,-5]
-# n=len(nums)
-# maxi=float("-inf")
-# total=0
-# for i in range(0,n):
-#     total=total + nums[i]
-#     maxi=max(maxi,total)
-#     if total <0:
-#         total=0
-#     print(maxi)
-
